@@ -43,7 +43,7 @@ The application was developed through a user-centered research process involving
 ## System Architecture
 
 <p align="center">
-  <img src="dialogue-workflow.png" width="600" alt="WellPath Dialogue Workflow"/>
+  <img src="dialogue-workflow.png" width="400" alt="WellPath Dialogue Workflow"/>
 </p>
 
 <p align="center">
